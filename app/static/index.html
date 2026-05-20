@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self Marketing Writer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">INTERNAL RECRUITMENT TOOL</p>
+        <h1>취업용 자기소개서 초안 작성 도우미</h1>
+        <p class="lead">
+          지원 회사, 직무, 강점, 경험, 지원 동기를 구조화해서 취업용 자기소개서 초안을 빠르게 만듭니다.
+          기본 설정에서는 서버에 저장하지 않고, 내부 검토용 초안만 생성합니다.
+        </p>
+      </div>
+      <div class="status" id="healthStatus">상태 확인 중...</div>
+    </section>
+
+    <section class="content">
+      <form id="essayForm" class="panel">
+        <h2>지원 정보 입력</h2>
+        <label>이름<input name="applicant_name" required /></label>
+        <label>지원 회사<input name="target_company" required placeholder="예: 삼성전자" /></label>
+        <label>지원 직무<input name="target_role" required placeholder="예: 백엔드 개발자" /></label>
+        <label>강점<input name="strengths" required placeholder="예: 성실함, 분석력, 협업 능력" /></label>
+        <label>주요 경험<textarea name="experience" required placeholder="프로젝트, 인턴, 대외활동, 아르바이트 등 직무와 연결할 수 있는 경험"></textarea></label>
+        <label>지원 동기<textarea name="motivation" required placeholder="왜 이 회사와 직무에 지원하는지"></textarea></label>
+        <label>입사 후 목표<textarea name="future_goal" required placeholder="입사 후 어떤 기여와 성장을 목표로 하는지"></textarea></label>
+        <button type="submit">초안 생성</button>
+      </form>
+
+      <section class="panel result">
+        <div class="result-header">
+          <h2>생성 결과</h2>
+          <span id="modeBadge">mode: -</span>
+        </div>
+        <pre id="resultText">아직 생성된 초안이 없습니다.</pre>
+      </section>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
